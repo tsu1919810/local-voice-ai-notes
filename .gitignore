@@ -1,0 +1,48 @@
+# Recordings and generated audio
+*.wav
+*.mp3
+*.flac
+*.ogg
+*.m4a
+recordings/
+generated/
+cache/
+
+# Conversation history and logs
+history/
+logs/
+*.log
+*.jsonl
+
+# Local config and secrets
+.env
+.env.*
+config.local.*
+*.local.json
+*.local.yaml
+*.local.yml
+credentials*
+*secret*
+*.pem
+*.key
+
+# Model weights
+models/
+*.bin
+*.gguf
+*.onnx
+*.pt
+*.pth
+*.safetensors
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# OS and editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
